@@ -1,0 +1,19 @@
+.searchForm {
+  width: 13rem;
+}
+
+.searchInput {
+  width: 100%;
+}
+
+@media (max-width: 996px) {
+  .searchForm {
+    width: 10rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .searchForm {
+    width: 7.5rem;
+  }
+}
